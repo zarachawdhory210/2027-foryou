@@ -6,7 +6,7 @@ export function initEnvelope(text){
     env.disabled=true;
     const show=async()=>{
       env.style.display='none';env.nextElementSibling.hidden=true;
-      letter.innerHTML='<div><h3>Anya Medam…</h3><p class="typing"></p></div><aside></aside><b>Best Friend</b>';
+      letter.innerHTML='<div><h3>Ari…</h3><p class="typing"></p></div><aside></aside><b>Just Friend</b>';
       C.memories.slice(0,4).forEach((s,i)=>letter.querySelector('aside').append(pic(s,`https://picsum.photos/seed/m${i}/400/400`)));
       const sec=letter.closest('section');
       sec.querySelectorAll('.stk').forEach(e=>e.remove());
