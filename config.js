@@ -1,5 +1,5 @@
 export default {
-  name: 'Arisha', from: 'ZA\n~Your Shadow~',
+  name: 'Arisha', from: 'Zara\n~Your Shadow~',
   wish: 'Happy New Year 2027, {name}!',  
   shayari: ["I know I'm not perfect for you but I promise I'll always love you bbbbz-/🥹🫶",'New year, same me—still completely gone for you.,','May distance never weaken the love between us.,','My first smile of 2027 is dedicated to you.'],
     puzzlePhoto: 'assets/photos/puzzle.jpg',
